@@ -1,0 +1,61 @@
+{
+  "name": "@local/dsh-session-files",
+  "version": "1.0.0",
+  "description": "A DeepSeek Harness sidebar plugin for browsing, previewing, favoriting, organizing, and exporting files written by every session.",
+  "license": "MIT",
+  "homepage": "https://github.com/pckkk/dsh-session-files#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pckkk/dsh-session-files.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pckkk/dsh-session-files/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "session-files",
+    "markdown",
+    "favorites",
+    "archive"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node tests/run-all.mjs"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
+}

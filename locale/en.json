@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session files",
+    "description": "Open Session files from the left sidebar to gather files written by all DSH sessions. Filter by workspace, type, file extension, status, and keyword; show only files delivered with present; favorite files and group them into favorite folders; and configure hidden-file rules similar to VS Code files.exclude. Click a file name to preview it in a side panel inside the plugin page; Markdown files render headings, lists, tables, code blocks, and links (raw HTML is not executed); use the row action to jump to its source conversation, export ZIPs grouped by session, mark files organized or ignored, move files with undo/restore, preview and undo an auto-archive rule, and configure the automatic refresh interval and unit. PDF files show a summary with page count and a first-page thumbnail; their text is not extracted. Only existing files recorded by write, edit, apply_patch, present, and document conversion are included. Files created by shell commands alone are not discovered."
+  }
+}
